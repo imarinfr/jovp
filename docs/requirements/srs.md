@@ -35,7 +35,8 @@ C API, Java API, OPI protocol version compatibility.
 Start-up time, memory, logging, licensing.
 
 ## 8. Traceability
-Generated table: requirement → tests → validation reports.
+Generated table: hazard (D16) → requirement → tests → validation reports. Requirements that
+implement a risk control are marked with the HAZ ID.
 
 ## Change log
 | Date | Change | By |
