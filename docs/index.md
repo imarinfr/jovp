@@ -9,7 +9,7 @@ rework, written as Markdown and reviewed in the same pull requests as the code.
 | D2 | Architecture description | Developers | [design/architecture.md](design/architecture.md) |
 | D3 | Architecture decision records | Developers | [adr/](adr/) |
 | D4 | Validity issue register | Developers, scientists | [quality/validity-register.md](quality/validity-register.md) |
-| D5 | OPI protocol specification | OPI integrators | [specs/opi-protocol.md](specs/opi-protocol.md) |
+| D5 | OPI protocol specification (deferred) | OPI integrators | [specs/opi-protocol.md](specs/opi-protocol.md) |
 | D6 | Stimulus model specification | Developers, scientists | [design/stimulus-model.md](design/stimulus-model.md) |
 | D7 | Vulkan parameter catalogue | Developers, experiment authors | [specs/vulkan-parameters.md](specs/vulkan-parameters.md) |
 | D8 | API reference | Experiment authors | [reference/](reference/) (generated) |
@@ -19,6 +19,9 @@ rework, written as Markdown and reviewed in the same pull requests as the code.
 | D12 | Platform support matrix | Everyone | [validation/platform-matrix.md](validation/platform-matrix.md) |
 | D13 | User guide | Experiment authors, OPI users | [guide/](guide/) |
 | D14 | Migration guide and changelog | Existing users | [release/migration-0.1.md](release/migration-0.1.md), [CHANGELOG](../CHANGELOG.md) |
+
+Current focus: the native JOVP conversion (phases 0 and 1). OPI documents (D5, and OPI entries
+in D4 and D14) are deferred until OPI work starts.
 
 ## Conventions
 

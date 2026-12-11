@@ -1,6 +1,6 @@
 # D5 OPI protocol specification
 
-Status: Draft · Protocol version: · Owner:
+Status: Deferred (OPI work comes after the native JOVP conversion) · Protocol version: · Owner:
 
 The JSON Schema files in `specs/opi/` are the source of truth. This page explains them; tests
 validate real messages against the same schemas.
